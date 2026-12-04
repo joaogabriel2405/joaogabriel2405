@@ -1,35 +1,36 @@
-# Olá, eu sou João Gabriel! 👋
+# João Gabriel Souza Oliveira
 
-**Estudante de Ciência da Computação | Desenvolvimento Back-end**
+**Ciência da Computação · UNIFACS | Desenvolvimento de Software | Full Stack em formação**
+
+Lauro de Freitas, Bahia, Brasil · Em busca de estágio em tecnologia.
 
 ## Sobre mim
 
-- 🎓 Ciência da Computação na UNIFACS — 3º semestre
-- 📍 Salvador, Bahia, Brasil
-- 🌱 Desenvolvendo conhecimentos em Java, programação e engenharia de software
-- 💼 Em busca de oportunidades de estágio em tecnologia
+Sou estudante de Ciência da Computação, com experiência acadêmica em desenvolvimento back-end no projeto CallZUP. Meu objetivo é evoluir como desenvolvedor Full Stack, ampliando meus conhecimentos em front-end, back-end e integração de sistemas.
 
-## Tecnologias e ferramentas
+## Conhecimentos e ferramentas
 
-![Java](https://img.shields.io/badge/Java-Básico-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+- Java — básico
+- Lógica de programação e fundamentos de engenharia de software
+- Supabase — experiência acadêmica
+- GitHub e Vercel — ferramentas utilizadas em projeto acadêmico
 
 ## Projeto em destaque
 
 ### CallZUP — Corporate Logistics Chat
 
-Projeto acadêmico desenvolvido em equipe, voltado à comunicação corporativa no setor de logística.
+Plataforma acadêmica de comunicação corporativa para o setor de logística, desenvolvida em equipe na UNIFACS. Minha atuação foi no back-end.
 
-**Minha atuação:** desenvolvimento back-end, com experiência acadêmica utilizando Supabase, Vercel e GitHub.
+- [Código-fonte da equipe](https://github.com/bernardomam/-CORPORATE-LOGISTICS-CHAT)
+- [Aplicação publicada](https://corporate-logistics-chat-w67h.vercel.app/)
+- [Registro do projeto no meu portfólio](https://github.com/joaogabriel2405/corporate-logistics-chat)
 
-[Repositório do projeto](https://github.com/bernardomam/-CORPORATE-LOGISTICS-CHAT) · [Demonstração](https://corporate-logistics-chat-w67h.vercel.app/)
+## Próximos objetivos de aprendizado
 
-## Atividade no GitHub
-
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=joaogabriel2405&show_icons=true&theme=github_dark&hide_border=true)
+- HTML, CSS e JavaScript para desenvolvimento front-end
+- Integração entre interfaces, APIs e bancos de dados
+- Boas práticas de desenvolvimento e documentação
 
 ## Contato
 
-[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joao.gabriel.oliveira2405@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/joão-gabriel-souza-oliveira-b69334454/) · [E-mail](mailto:joao.gabriel.oliveira2405@gmail.com)
